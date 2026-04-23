@@ -1,0 +1,8 @@
+torch
+torchvision
+opencv-python
+pillow
+faiss-cpu
+streamlit
+numpy
+git+https://github.com/openai/CLIP.git
